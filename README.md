@@ -31,4 +31,4 @@ bun run generate
 
 It creates
 ## deployment
-run `./pu.sh 1.0.0`
+run `./pu.sh latest`

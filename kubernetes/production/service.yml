@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: bg-eraser
+  namespace: projects
+  labels:
+    app: bg-eraser
+spec:
+  type: ClusterIP
+  selector:
+    app: bg-eraser
+  ports:
+    - port: 80
+      targetPort: 80
+      protocol: TCP
